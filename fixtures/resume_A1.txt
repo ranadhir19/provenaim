@@ -1,0 +1,27 @@
+Jordan Example
+AGENTIC AI PLATFORM LEADER - MULTI-AGENT ORCHESTRATION - AGENT EVALUATION
+Example City, ST - jordan.example@example.com
+US permanent resident - no sponsorship required
+SUMMARY
+AI systems engineering leader who designs, builds and ships production agentic AI systems end to end.
+Principal Research Scientist at Example Global, where they architected a governed 20-service agentic AI platform.
+PhD in AI with 20+ years across AI research, quantitative finance and enterprise AI.
+Inventor on 53 US patents and patent applications - 10 issued; author of a book on LLM inference engines.
+Has built and led teams of up to 17 direct reports and delivered for 20+ institutional clients.
+CORE SKILLS
+AI systems: multi-agent orchestration, agentic AI platforms, Model Context Protocol (MCP), LangGraph, LLM evaluation.
+Engineering: Python, FastAPI, REST APIs, PostgreSQL, distributed systems, containers, CI/CD pipelines, Azure cloud.
+ML and data: anomaly detection, time-series forecasting, NLP, embeddings, knowledge graphs, MLOps, data pipelines, Azure Databricks, SQL.
+Leadership: AI strategy and product roadmaps, hiring and mentoring, executive and stakeholder communication, research-to-production delivery.
+SELECTED RESULTS
+Reduced model calls by 47.6 percent (42 to 22) with unchanged outcomes in a six-scenario orchestration benchmark.
+Proved deterministic, auditable AI governance by replaying 4,402 platform decisions with zero changes.
+Cut specialist report retrieval from 4-8 hours to 15-30 minutes using LLM and RAG agents, with human review retained.
+PROFESSIONAL EXPERIENCE
+Principal Research Scientist, AI and Innovation - Example Global - Nov 2021 to Present
+Architected a distributed, 20-service governed agentic AI platform with human-checkpoint policy gates and an evidence ledger.
+Built LangGraph and custom multi-agent workflows, including code, test and security-review agents behind human approval gates.
+Engineered evaluation harnesses: a 1,046-question suite scored by five critic agents against explicit pass standards.
+Director, Data Science - Example Global - Apr 2019 to Oct 2021
+Built a data-science team, defined roles, hired and mentored data scientists across business verticals.
+Architected ML services for an AIOps platform: streaming pipelines into search and graph stores for incident operations.

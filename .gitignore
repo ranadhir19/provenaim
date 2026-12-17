@@ -1,0 +1,6 @@
+# Candidate personal data — never committed
+data/
+packages/
+*.muse-github-snapshot-sync.json
+__pycache__/
+*.pyc

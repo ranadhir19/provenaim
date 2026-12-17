@@ -1,0 +1,11 @@
+VP of Engineering, AI Platform — ExampleCo
+Location: Remote, United States. Salary range $260,000 - $340,000 plus bonus and equity.
+We are looking for a senior AI engineering leader to own our agentic AI platform:
+multi-agent orchestration, LLM evaluation, RAG pipelines and agent frameworks,
+shipped to production with human approval gates and audit trails.
+Requirements: 12+ years software engineering including 5+ years leading
+engineering teams; production LLM and agentic systems; Python; cloud experience
+with AWS, Azure, or GCP; experience with evaluation harnesses and MLOps;
+strong executive communication. You will lead a team of senior engineers and
+technical leads (individual contributors), set the AI platform roadmap, and
+partner with product and compliance on governed AI delivery.

@@ -1,0 +1,6 @@
+Director of Engineering — ExampleSoft
+Location: Onsite, Springfield. Salary range $150,000 - $190,000.
+Requirements: 10+ years software engineering; at least 3 years leading managers
+(second-line management experience required); deep Kubernetes, Go and Terraform
+expertise required; AWS-only cloud environment (deep AWS expertise required);
+own the platform roadmap for our internal infrastructure organisation.
